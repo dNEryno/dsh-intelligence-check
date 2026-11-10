@@ -1,0 +1,8 @@
+/bin/*
+!/bin/quality-check-*
+/dist/
+/artifacts/
+/data/
+/node_modules/
+/.scratch/
+*.tmp
